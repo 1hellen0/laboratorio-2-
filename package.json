@@ -23,6 +23,6 @@
     "mongodb": "^7.9.1"
   },
   "devDependencies": {
-    "mongodb-memory-server-core": "^11.4.0"
+    "mongodb-memory-server-core": "^12.1.0"
   }
 }
